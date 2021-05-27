@@ -16,6 +16,10 @@ This document applies to the Information technology personnel who performs the d
 * Select small size dimensions
 * Update Alt text
 * Click on Save
+
+| table | definition |
+--- | --- 
+| 1 | Newton is well known for his invention | 
 * Verify the changes on the respective Page on the website 
 
 
