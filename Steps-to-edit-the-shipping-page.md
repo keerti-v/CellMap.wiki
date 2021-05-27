@@ -12,10 +12,11 @@ This document applies to the Information technology personnel who performs the d
 * Verify the changes on the website
 ## 3.2 Steps to insert the country flag 
 * Download JPG Flag image from google 
-* Select the Insert field on the above context box and insert the image.
+* > Select the Insert field on the above context box and insert the image.
 * Select small size dimensions
 * Update Alt text
 * Click on Save
+![This is Distacart Logo](https://github.com/keerti-v/CellMap/blob/master/Capture.PNG)
 
 | table | definition |
 --- | --- 
