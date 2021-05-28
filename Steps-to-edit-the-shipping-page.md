@@ -1,9 +1,14 @@
-# 1. Purpose 
+# Table of contents
+1. [Purpose](#Purpose)
+2. [Scope](#Scope)
+
+
+# Purpose 
 This procedure describes how to edit the shipping page.
-# 2. Scope
+# Scope
 This document applies to the Information technology personnel who performs the development changes.
-# 3. Procedure
-## 3.1 Steps to edit the shipping page
+# Procedure
+## Steps to edit the shipping page
 * Log in to your Shopify admin panel
 * Click on Online Store – Pages
 * Click on the Shipping Title 
